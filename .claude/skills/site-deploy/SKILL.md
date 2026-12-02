@@ -26,6 +26,6 @@ Schema, categories, and `coverIcon` values live in `src/content.config.ts` and `
 
 4. Confirm required frontmatter, valid URLs, existing figure paths, and alt text.
 
-Work on a dedicated branch, never directly on `main`. Follow Validation in `AGENTS.md`, then commit the intended files (`content(page): update <route>` or `content(project): upsert <slug>`). Open a pull request against `main` and wait for green CI. Merge only after Silas' OK; the merge to `main` deploys GitHub Pages.
+Work on a dedicated branch, never directly on `main`. Follow Validation in `CLAUDE.md`, then commit the intended files (`content(page): update <route>` or `content(project): upsert <slug>`). Open a pull request against `main` and wait for green CI. Merge only after Silas' OK; the merge to `main` deploys GitHub Pages.
 
 Stop and ask before committing if the change goes beyond markdown and figures.
