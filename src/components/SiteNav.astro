@@ -44,7 +44,7 @@ const items: { key: NavKey; href: string }[] = [
               <a
                 role="menuitemradio"
                 aria-checked={code === lang ? "true" : "false"}
-                href={code === lang ? Astro.url.pathname : switchPath(lang, alternate)}
+                href={code === lang ? (current === null && !alternate ? pagePath(lang, 'home') : Astro.url.pathname) : switchPath(lang, alternate)}
                 hreflang={HTML_LANG[code]}
                 lang={HTML_LANG[code]}
               >
