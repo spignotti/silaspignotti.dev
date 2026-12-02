@@ -9,7 +9,7 @@ description: "How this site handles data: hosting, no cookies, contact by e-mail
 
 ## Controller
 
-I am the controller, Silas Pignotti, Berlin. Address and e-mail are in the [legal notice](/en/legal-notice).
+I am the controller, Silas Pignotti, Berlin. Address and e-mail are in the [legal notice](/en/legal-notice/).
 
 ## Hosting and server logs
 

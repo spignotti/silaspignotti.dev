@@ -13,15 +13,15 @@ export type NavKey = 'home' | 'projects'
 const PATHS: Record<Lang, Record<PageKey, string>> = {
   de: {
     home: '/',
-    projects: '/projekte',
-    imprint: '/impressum',
-    privacy: '/datenschutz',
+    projects: '/projekte/',
+    imprint: '/impressum/',
+    privacy: '/datenschutz/',
   },
   en: {
     home: '/en/',
-    projects: '/en/projects',
-    imprint: '/en/legal-notice',
-    privacy: '/en/privacy',
+    projects: '/en/projects/',
+    imprint: '/en/legal-notice/',
+    privacy: '/en/privacy/',
   },
 }
 
@@ -30,7 +30,7 @@ export function pagePath(lang: Lang, page: PageKey): string {
 }
 
 export function projectPath(lang: Lang, slug: string): string {
-  return `${PATHS[lang].projects}/${slug}`
+  return `${PATHS[lang].projects}${slug}/`
 }
 
 export function otherLang(lang: Lang): Lang {
@@ -105,6 +105,7 @@ export const UI = {
     notFoundHome: 'Zur Startseite',
     notFoundSeo: 'Seite nicht gefunden · Silas Pignotti',
     legalNote: 'Der rechtliche Text folgt.',
+    mapSource: 'Karte: Geoportal Berlin, © OpenStreetMap-Mitwirkende, ODbL',
   },
   en: {
     skip: 'Skip to content',
@@ -139,6 +140,7 @@ export const UI = {
     notFoundHome: 'Go to home page',
     notFoundSeo: 'Page not found · Silas Pignotti',
     legalNote: 'Der rechtliche Text folgt.',
+    mapSource: 'Map: Geoportal Berlin, © OpenStreetMap contributors, ODbL',
   },
 } as const
 

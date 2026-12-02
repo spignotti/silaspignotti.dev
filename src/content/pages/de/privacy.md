@@ -9,7 +9,7 @@ description: "Wie diese Website mit Daten umgeht: Hosting, keine Cookies, E-Mail
 
 ## Verantwortlicher
 
-Verantwortlicher bin ich, Silas Pignotti, Berlin. Anschrift und E-Mail stehen im [Impressum](/impressum).
+Verantwortlicher bin ich, Silas Pignotti, Berlin. Anschrift und E-Mail stehen im [Impressum](/impressum/).
 
 ## Hosting und Server-Logfiles
 
