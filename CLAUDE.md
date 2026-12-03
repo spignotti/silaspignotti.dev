@@ -15,7 +15,7 @@ This repository is the only source for all site copy: pages in `src/content/page
 
 Astro 5, Tailwind CSS 4, content collections, GitHub Pages. Static-first. Add a client script only when a page needs it. Do not add React unless a tiny inline script cannot do the job.
 
-Copy lives only in `src/content/`. Visual tokens live in `src/styles/tokens.css` (Personal Brand Guide v1.1, 06.11.2026). Visuals follow `docs/design-spec.md` and `docs/style.md`.
+Domain, mail and Search Console: `docs/domain.md`. Copy lives only in `src/content/`. Visual tokens live in `src/styles/tokens.css` (Personal Brand Guide v1.1, 06.11.2026). Visuals follow `docs/design-spec.md` and `docs/style.md`.
 
 ## Validation
 
