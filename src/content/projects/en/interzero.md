@@ -5,7 +5,7 @@ kind: "case"
 order: 4
 title: "Data analysis at Interzero"
 seoTitle: "Data analysis at Interzero: Metrics and volume forecasting · Silas Pignotti"
-description: "For Interzero I developed the calculation logic for metrics and a volume forecast that now runs in the web application of its plastics sorting business."
+description: "As a working student at Interzero I automated the analysis of plant data: from heterogeneous raw data to verified metrics and forecasts for day-to-day operations."
 role: "Working student in data analysis"
 period: "since May 2025"
 status: "ongoing"
@@ -15,14 +15,16 @@ keyFigures: []
 figures: []
 ---
 
-## Task
+## The task
 
-Interzero wanted to show metrics and a forecast of incoming volumes in the web application of its plastics sorting business. The requirements came from management, the backend developers were to implement them, and in between there were no clear rules for how to calculate.
+Since May 2025 I have been a working student in data analysis at Interzero Plastics Sorting GmbH. The sorting plants produce data continuously, each plant with its own specifications and naming, and accordingly inconsistent. Until now, metrics for operations were derived from this in a largely manual process with Excel. This process was to be automated.
 
-## Approach
+## My contribution
 
-I clarified with both sides what should apply, which data is available for it and how the calculation handles special cases. I documented the rules and implemented them as a reference in Python and SQL. For the volume forecast I tested several approaches on past data against a simple baseline forecast.
+I started with the existing process and the metrics and revised the logic together with management. A forecast was added, for which I tested several approaches on past data.
+
+Most of the work was in the data itself. I checked the raw data for quality and errors and developed a pipeline in Python and SQL that cleans it and derives the metrics from it.
 
 ## Result
 
-The developers took the logic over into the web application. I compared the calculation in production with my reference until both returned the same values.
+I handed the code over together with reference data to the backend team, which moved it into the production application. The reference data makes it possible to verify every calculation there. Today the metrics are available automatically, up to date every day and quality-checked.
