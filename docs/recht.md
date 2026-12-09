@@ -4,7 +4,7 @@ Not legal advice. Operator: Silas Pignotti, sole proprietor (Einzelunternehmer),
 
 ## Live state
 - Imprint (`/impressum`, `/en/legal-notice`) and privacy page (`/datenschutz`, `/en/privacy`) are filled. Address: home address. Contact: e-mail on the domain; no second contact path and no W-IdNr yet (add once the tax office assigns it; then the line "no USt-IdNr" needs a check).
-- Hosting: GitHub Pages (IP and access time, Art. 6(1)(f) GDPR, DPF). Mail: Cloudflare Email Routing to Gmail.
+- Hosting: Cloudflare Workers (IP and access time, Art. 6(1)(f) GDPR; DPA part of Cloudflare's terms, DPF by Cloudflare's own statement). Mail: Cloudflare Email Routing to Gmail.
 - No cookies, no analytics (PostHog removed), no third-party scripts or fonts (Geist local, OFL file included). The only storage is the `theme` choice in the browser, described in the privacy page. No consent banner needed (§ 25 TDDDG).
 - Not needed: disclaimer, ODR link (gone since 20.07.2025), BFSG (micro enterprise), responsible-person line § 18(2) MStV (no editorial content; recheck if a blog is added).
 
@@ -19,7 +19,7 @@ Not legal advice. Operator: Silas Pignotti, sole proprietor (Einzelunternehmer),
 
 ## Open
 - Whether a private Gmail account is acceptable for client mail (no Art. 28 contract; Workspace has one). Planned: Workspace once the first new client signs.
-- GitHub Pages has no separate AVV found; DPF challenge (Latombe) pending at the CJEU.
+- DPF challenge (Latombe) pending at the CJEU.
 - DINO approval and "freiberuflich" wording: check against the About page.
 
 Main sources: § 5 DDG, Art. 13 GDPR, § 25 TDDDG, DSK Orientierungshilfe Digitale Dienste (Nov 2024), Art. 50 AI Act.
