@@ -2,8 +2,7 @@
 lang: "de"
 slug: "data-analysis"
 order: 2
-title: "Datenauswertung und Automatisierung"
-summary: "Ich berechne Kennzahlen und Prognosen aus Rohdaten. Die Auswertung läuft danach von selbst, als automatisierte Pipeline oder als Bericht, der sich selbst aktualisiert."
-tools: "Python, SQL"
+title: "Daten und Automatisierung"
+summary: "Aus Rohdaten baue ich Pipelines, die Kennzahlen und Prognosen ohne Handarbeit liefern. Einen Ablauf automatisiere ich so, dass er wiederholbar und messbar bleibt. Ein KI-Modell ist dabei oft nur ein Baustein, und die Daten aus dem laufenden Prozess zeigen, wo er sich verbessern lässt."
 proof: "[Kennzahlen und Mengenprognose](/#kpi-reference), [Masterarbeit](/projekte/berlin-lst-downscaling/)"
 ---

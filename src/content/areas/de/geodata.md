@@ -3,7 +3,6 @@ lang: "de"
 slug: "geodata"
 order: 1
 title: "Geodaten und Fernerkundung"
-summary: "Ich werte Geodaten und Satellitendaten aus und trainiere und prüfe Modelle darauf (Geospatial Data Science). Mit räumlichen Werkzeugen beantworte ich Planungsfragen, etwa in der Tourenplanung und im Routing."
-tools: "Python, PyTorch, Google Earth Engine, Google Cloud, Landsat, Sentinel-2"
-proof: "[Masterarbeit](/projekte/berlin-lst-downscaling/), [Urban Tree Transfer](/projekte/urban-tree-transfer/), [Tourengenie](/projekte/tourengenie/)"
+summary: "Ich beantworte räumliche Fragen mit Daten. Dafür nutze ich die Methoden der Geospatial Data Science, von der Auswertung von Satellitenbildern bis zu Machine-Learning-Modellen auf räumlichen Daten. Fehlen die passenden Daten, erhebe oder erzeuge ich sie selbst."
+proof: "[Masterarbeit](/projekte/berlin-lst-downscaling/), [Urban Tree Transfer](/projekte/urban-tree-transfer/)"
 ---

@@ -2,8 +2,7 @@
 lang: "de"
 slug: "software"
 order: 3
-title: "Softwareentwicklung bis in den Betrieb"
-summary: "Ich entwickle Frontend und Backend und betreibe beides selbst, mit Server, Datenbank, CI/CD, Staging und Backups. Ich arbeite dabei mit Agentic Software Engineering."
-tools: "Python, FastAPI, PostgreSQL, Supabase, Docker, GitHub Actions"
+title: "Software bis in den Betrieb"
+summary: "Wenn eine Lösung eine eigene Anwendung braucht, entwickle ich sie und betreibe sie auch selbst. So ist eine Software für die Tourenplanung entstanden, mit der mehrere Betriebe heute täglich arbeiten."
 proof: "[Tourengenie](/projekte/tourengenie/)"
 ---

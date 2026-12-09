@@ -2,8 +2,7 @@
 lang: "en"
 slug: "software"
 order: 3
-title: "Software development and operations"
-summary: "I build frontend and backend and run both myself, including server, database, CI/CD, staging and backups. I work with agentic software engineering."
-tools: "Python, FastAPI, PostgreSQL, Supabase, Docker, GitHub Actions"
+title: "Software, from build to operations"
+summary: "When a solution needs its own application, I build it and run it myself. This is how a route planning software came about that several companies now work with every day."
 proof: "[Tourengenie](/en/projects/tourengenie/)"
 ---

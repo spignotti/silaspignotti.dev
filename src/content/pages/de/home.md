@@ -1,13 +1,13 @@
 ---
 lang: "de"
 page: "home"
-title: "Silas Pignotti · Geodaten, Datenauswertung und Softwareentwicklung"
-description: "Ich werte in Berlin Geodaten und Satellitendaten aus, automatisiere Auswertungen und entwickle Software für den laufenden Betrieb."
+title: "Silas Pignotti · Geodaten, Automatisierung und Softwareentwicklung"
+description: "Ich beantworte räumliche Fragen mit Geodaten und Satellitendaten, automatisiere Abläufe und entwickle und betreibe Software. Berlin."
 ---
 
 # Silas Pignotti
 
-Geodaten, Datenauswertung und Softwareentwicklung in Berlin.
+Geodaten, Automatisierung und Softwareentwicklung in Berlin.
 
 ## Bereiche
 
@@ -15,13 +15,15 @@ Geodaten, Datenauswertung und Softwareentwicklung in Berlin.
 
 ## Über mich
 
-Ich habe Stadt- und Regionalplanung an der TU Berlin studiert und bin danach zur Geoinformation gewechselt. Im Master an der Berliner Hochschule für Technik beschäftige ich mich mit Fernerkundung, Geo Data Science und maschinellem Lernen und gebe meine Masterarbeit im Dezember 2026 ab. Aus der Arbeit mit Geodaten und Modellen bin ich dazu gekommen, auch Software für den Betrieb zu bauen.
+Ich habe Stadt- und Regionalplanung an der TU Berlin studiert und dort gelernt, räumliche Fragen zu stellen. Mehr noch hat mich interessiert, wie man sie mit Daten beantwortet, und so bin ich zur Geoinformation an die Berliner Hochschule für Technik gekommen. Das Studium schließe ich Anfang 2027 ab.
+
+Daraus ist meine Arbeitsweise geworden: ein Problem erst verstehen, es in Bausteine zerlegen und die Lösung dann selbst bauen, ob als Analyse, als Automatisierung oder als Software. Neben dem Studium arbeite ich als Werkstudent in der Datenanalyse bei Interzero und entwickle und betreibe selbstständig eine Software, mit der Betriebe ihre Touren planen.
 
 [LinkedIn](https://www.linkedin.com/in/silas-pignotti/)
 
 ## Kontakt
 
-Ich bin offen für Projekte und Stellen in diesen Feldern.
+Ich freue mich über Anfragen zu Projekten und Stellen.
 
 - [E-Mail](mailto:mail@silaspignotti.dev)
 - [LinkedIn](https://www.linkedin.com/in/silas-pignotti/)

@@ -2,8 +2,7 @@
 lang: "en"
 slug: "data-analysis"
 order: 2
-title: "Data analysis and automation"
-summary: "I calculate metrics and forecasts from raw data. The analysis then runs on its own, as an automated pipeline or a report that updates itself."
-tools: "Python, SQL"
+title: "Data and automation"
+summary: "I turn raw data into pipelines that deliver metrics and forecasts without manual work. When I automate a process, I make sure it stays repeatable and measurable. An AI model is often just one building block, and the data from the running process shows where it can be improved."
 proof: "[Metrics and volume forecasting](/en/#kpi-reference), [Master's thesis](/en/projects/berlin-lst-downscaling/)"
 ---

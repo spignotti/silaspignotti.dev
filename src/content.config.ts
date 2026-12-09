@@ -32,7 +32,6 @@ const areas = defineCollection({
     order: z.number(),
     title: z.string(),
     summary: z.string(),
-    tools: z.string(),
     proof: z.string(),
   }),
 })

@@ -3,7 +3,6 @@ lang: "en"
 slug: "geodata"
 order: 1
 title: "Geodata and remote sensing"
-summary: "I analyse geodata and satellite data, and I train and test models on them (geospatial data science). I use spatial tools to answer planning questions, for example in route planning and vehicle routing."
-tools: "Python, PyTorch, Google Earth Engine, Google Cloud, Landsat, Sentinel-2"
-proof: "[Master's thesis](/en/projects/berlin-lst-downscaling/), [Urban Tree Transfer](/en/projects/urban-tree-transfer/), [Tourengenie](/en/projects/tourengenie/)"
+summary: "I answer spatial questions with data. For that I use the methods of geospatial data science, from analysing satellite imagery to machine learning models on spatial data. Where the right data is missing, I collect or produce it myself."
+proof: "[Master's thesis](/en/projects/berlin-lst-downscaling/), [Urban Tree Transfer](/en/projects/urban-tree-transfer/)"
 ---

@@ -58,12 +58,11 @@ const rest = cases.slice(1)
           <div class="field">
             <h3>{headingNbsp(area.data.title)}</h3>
             <p>{area.data.summary}</p>
-            <dl>
-              <div><dt>{ui.tools}</dt><dd>{area.data.tools}</dd></div>
-              {proof && (
+            {proof && (
+              <dl>
                 <div><dt>{ui.proof}</dt><dd set:html={inlineHtml(proof, 'tl tl-acc')} /></div>
-              )}
-            </dl>
+              </dl>
+            )}
           </div>
         )
       })}
