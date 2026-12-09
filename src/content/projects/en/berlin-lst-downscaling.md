@@ -40,7 +40,7 @@ Because there is no measured temperature at 10 m that a model could learn from, 
 
 ## The evaluation
 
-To measure what each kind of data contributes, I leave out groups of inputs while keeping the architecture fixed, and compare the result with a random forest and with the unrefined measurement. The model is trained on the years up to 2023 and selected on 2024, and I opened the year 2025 exactly once for the test.
+To measure what each kind of data contributes, I leave out groups of inputs while keeping the architecture fixed, and compare the result with a random forest and with the unrefined measurement. The model is trained on the years up to 2023, selected on 2024 and tested on 2025.
 
 With a split by years, however, the model has already seen every city block. A spatial holdout and a spatial cross-validation are therefore added. I assess differences between models across several initialisations and with a paired bootstrap.
 

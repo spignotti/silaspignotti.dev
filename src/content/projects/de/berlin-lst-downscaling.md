@@ -40,7 +40,7 @@ Weil es auf 10 m keine gemessene Temperatur gibt, an der ein Modell lernen könn
 
 ## Die Prüfung
 
-Um den Beitrag der einzelnen Daten zu messen, lasse ich bei gleicher Architektur gezielt Gruppen von Eingangsdaten weg und vergleiche das Ergebnis mit einem Random Forest und mit der unverfeinerten Messung. Trainiert wird mit den Jahren bis 2023, ausgewählt am Jahr 2024, und das Jahr 2025 habe ich genau einmal für den Test geöffnet.
+Um den Beitrag der einzelnen Daten zu messen, lasse ich bei gleicher Architektur gezielt Gruppen von Eingangsdaten weg und vergleiche das Ergebnis mit einem Random Forest und mit der unverfeinerten Messung. Trainiert wird mit den Jahren bis 2023, ausgewählt am Jahr 2024 und getestet am Jahr 2025.
 
 Bei einer Aufteilung nach Jahren hat das Modell allerdings jeden Häuserblock schon gesehen. Deshalb kommen ein Spatial Holdout und eine räumliche Kreuzvalidierung dazu. Unterschiede zwischen den Modellen bewerte ich über mehrere Initialisierungen und einen gepaarten Bootstrap.
 
