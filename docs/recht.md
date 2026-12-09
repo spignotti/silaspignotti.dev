@@ -3,7 +3,7 @@
 Not legal advice. Operator: Silas Pignotti, sole proprietor (Einzelunternehmer), not in the commercial register; no "e.K.". Source of truth for the texts: `src/content/pages/{de,en}/` (imprint, privacy).
 
 ## Live state
-- Imprint (`/impressum`, `/en/legal-notice`) and privacy page (`/datenschutz`, `/en/privacy`) are filled. Address: home address. Contact: e-mail on the domain; no second contact path and no W-IdNr yet (add once the tax office assigns it; then the line "no USt-IdNr" needs a check).
+- Imprint (`/impressum`, `/en/legal-notice`) and privacy page (`/datenschutz`, `/en/privacy`) are filled. Address: home address. Contact: e-mail on the domain and the contact form in the imprint (Worker `worker/index.js`, mail via Cloudflare to the mailbox, nothing stored); no W-IdNr yet (add once the tax office assigns it; then the line "no USt-IdNr" needs a check).
 - Hosting: Cloudflare Workers (IP and access time, Art. 6(1)(f) GDPR; DPA part of Cloudflare's terms, DPF by Cloudflare's own statement). Mail: Cloudflare Email Routing to Gmail.
 - No cookies, no analytics (PostHog removed), no third-party scripts or fonts (Geist local, OFL file included). The only storage is the `theme` choice in the browser, described in the privacy page. No consent banner needed (§ 25 TDDDG).
 - Not needed: disclaimer, ODR link (gone since 20.07.2025), BFSG (micro enterprise), responsible-person line § 18(2) MStV (no editorial content; recheck if a blog is added).

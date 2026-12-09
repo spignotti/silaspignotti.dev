@@ -33,6 +33,10 @@ E-Mails an die Adressen dieser Domain leitet Cloudflare (Cloudflare, Inc., USA) 
 
 Anfragen per E-Mail lösche ich sechs Monate nach dem letzten Kontakt, es sei denn, es kommt ein Vertrag zustande. Dann gelten die gesetzlichen Aufbewahrungsfristen (§ 147 AO, § 257 HGB).
 
+## Kontaktformular
+
+Wenn Sie mir über das Formular im Impressum schreiben, verarbeite ich Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Cloudflare nimmt die Angaben entgegen und stellt sie als E-Mail an mein Postfach bei Google (Gmail) zu. Auf der Website wird nichts gespeichert. Für die Löschung gilt dasselbe wie bei Anfragen per E-Mail.
+
 ## Ihre Rechte
 
 Sie haben das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21).

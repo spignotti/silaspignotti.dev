@@ -21,6 +21,10 @@ Danziger Straße 195
 
 Email: [mail@silaspignotti.dev](mailto:mail@silaspignotti.dev)
 
+Or directly through the form:
+
+[contact-form]
+
 
 ## VAT
 

@@ -1,0 +1,32 @@
+---
+import type { Lang } from '@/i18n'
+
+interface Props {
+  lang: Lang
+}
+
+const { lang } = Astro.props
+const t = {
+  de: { name: 'Name', email: 'E-Mail', message: 'Nachricht', send: 'Senden', ok: 'Danke, die Nachricht ist angekommen.', fail: 'Das hat nicht geklappt. Bitte prüfen Sie die Angaben oder schreiben Sie mir per E-Mail.' },
+  en: { name: 'Name', email: 'Email', message: 'Message', send: 'Send', ok: 'Thank you, your message has arrived.', fail: 'That did not work. Please check your entries or write to me by email.' },
+}[lang]
+---
+
+<form class="contact-form" id="contact-form" method="post" action="/api/contact">
+  <p class="contact-status" data-sent="1" role="status" hidden>{t.ok}</p>
+  <p class="contact-status" data-sent="0" role="alert" hidden>{t.fail}</p>
+  <input type="hidden" name="lang" value={lang} />
+  <label class="contact-trap" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+  <label>{t.name} <input type="text" name="name" required maxlength="100" autocomplete="name" /></label>
+  <label>{t.email} <input type="email" name="email" required maxlength="200" autocomplete="email" /></label>
+  <label>{t.message} <textarea name="message" required maxlength="5000" rows="6"></textarea></label>
+  <button class="btn" type="submit">{t.send}</button>
+</form>
+
+<script is:inline>
+  {
+    const sent = new URLSearchParams(location.search).get('sent')
+    const note = document.querySelector(`.contact-status[data-sent="${sent}"]`)
+    if (note) note.hidden = false
+  }
+</script>

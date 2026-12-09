@@ -1,9 +1,13 @@
 {
   "name": "silaspignotti-dev",
   "compatibility_date": "2026-12-02",
+  "main": "./worker/index.js",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
   },
+  // The destination is the secret CONTACT_TO (a verified Email Routing address).
+  "send_email": [{ "name": "MAIL" }],
   "previews": {}
 }

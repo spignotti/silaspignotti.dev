@@ -33,6 +33,10 @@ E-mails to addresses on this domain are forwarded by Cloudflare (Cloudflare, Inc
 
 I delete contact requests six months after the last contact, unless a contract results. In that case the statutory retention periods apply (§ 147 AO, § 257 HGB).
 
+## Contact form
+
+If you write to me through the form in the legal notice, I process your name, your e-mail address and your message in order to reply (Art. 6(1)(b) or (f) GDPR). Cloudflare receives the entries and delivers them as an e-mail to my mailbox at Google (Gmail). Nothing is stored on the website. Deletion follows the same rule as for requests by e-mail.
+
 ## Your rights
 
 You have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection (Art. 21).
