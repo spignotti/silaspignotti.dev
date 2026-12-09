@@ -19,8 +19,8 @@ keyFigures:
   - value: "rund 50 %"
     label: "mehr Wartungen je Tour"
 figures:
-  - { n: 1, shot: "tourengenie/planning", alt: "Planungsansicht von Tourengenie für Dezember: links die Touren des Monats nach Status, rechts Tour 3 mit sechs Stopps, Fahrzeiten und Ankunftszeiten. Fünf Stopps sind bestätigt und mit einem Schloss fixiert, einer ist noch offen.", caption: "Die Planungsansicht: Tour 3 ist in Abstimmung, fünf von sechs Terminen sind bestätigt und stehen fest.", section: "Die Lösung" }
-  - { n: 2, shot: "tourengenie/reschedule", alt: "Dialog zum Verschieben eines Termins bei Hotel Seidel, bisher Freitag, 4. Dezember, Tour 4. Empfohlen ist Donnerstag, 3. Dezember, auf der bestehenden Tour 5 mit einer Minute mehr Fahrt. Die übrigen Tage der zwei Wochen bräuchten jeweils eine neue Tour mit 66 bis 76 Minuten mehr Fahrt.", caption: "Ein Termin wird verschoben: Tourengenie schlägt Tage und Touren vor und zeigt für jeden Vorschlag die zusätzliche Fahrzeit.", section: "Die Lösung" }
+  - { n: 1, shot: "tourengenie/reschedule", alt: "Dialog zum Verschieben eines Termins bei Hotel Seidel, bisher Freitag, 4. Dezember, Tour 4. Empfohlen ist Donnerstag, 3. Dezember, auf der bestehenden Tour 5 mit einer Minute mehr Fahrt. Die übrigen Tage der zwei Wochen bräuchten jeweils eine neue Tour mit 66 bis 76 Minuten mehr Fahrt.", caption: "Ein Termin wird verschoben: Tourengenie schlägt Tage und Touren vor und zeigt für jeden Vorschlag die zusätzliche Fahrzeit.", section: "Ein Plan, der mitlebt" }
+  - { n: 2, shot: "tourengenie/planning", alt: "Planungsansicht von Tourengenie für Dezember: links die Touren des Monats nach Status, rechts Tour 3 mit sechs Stopps, Fahrzeiten und Ankunftszeiten. Fünf Stopps sind bestätigt und mit einem Schloss fixiert, einer ist noch offen.", caption: "Die Planungsansicht: Tour 3 ist in Abstimmung, fünf von sechs Terminen sind bestätigt und stehen fest.", section: "Software, die sich anpasst" }
 ---
 
 ## Das Problem
@@ -33,9 +33,13 @@ Software für Tourenplanung gibt es reichlich, und trotzdem nutzte der Betrieb k
 
 Die Tourenplanung selbst ist ein gelöstes Problem, ein Vehicle Routing Problem mit Zeitfenstern und Kapazitäten. Dafür nutze ich den Open-Source-Solver PyVRP. Meine Arbeit steckt in dem, was drumherum gefehlt hat.
 
-**Der Plan lebt mit.** Der Disponent stimmt die Termine am Telefon ab. Passt einem Kunden der Termin nicht, schlägt die Software noch im Gespräch den nächstbesten vor und plant danach alles neu, was noch nicht zugesagt ist. Zugesagte Termine behalten ihren Tag und ihr Zeitfenster. So bleibt der Monatsplan bis zum letzten Anruf aktuell.
+## Ein Plan, der mitlebt
 
-**Die Software passt sich dem Betrieb an.** Fahrzeuge, Anlagentypen, Intervalle, Öffnungszeiten und die Art, wie Termine abgestimmt werden, legt der Betrieb selbst fest. Bevor ein weiterer Betrieb startet, gehe ich mit ihm seinen Ablauf durch und baue, was noch fehlt.
+Der Disponent stimmt die Termine am Telefon ab. Passt einem Kunden der Termin nicht, schlägt die Software noch im Gespräch den nächstbesten vor und plant danach alles neu, was noch nicht zugesagt ist. Zugesagte Termine behalten ihren Tag und ihr Zeitfenster. So bleibt der Monatsplan bis zum letzten Anruf aktuell.
+
+## Software, die sich anpasst
+
+Fahrzeuge, Anlagentypen, Intervalle, Öffnungszeiten und die Art, wie Termine abgestimmt werden, legt der Betrieb selbst fest. Bevor ein weiterer Betrieb startet, gehe ich mit ihm seinen Ablauf durch und baue, was noch fehlt.
 
 ## Ergebnis
 

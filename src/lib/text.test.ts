@@ -40,6 +40,6 @@ test('a comma inside a link label or target does not split the proof', () => {
 
 test('only dead case links leave nothing to render', () => {
   assert.equal(pruneDeadCaseLinks('', [], 'de'), '')
-  assert.equal(pruneDeadCaseLinks('[KPI-Referenz](/projekte/kpi-reference)', [], 'de'), '')
+  assert.equal(pruneDeadCaseLinks('[KPI-Referenz](/projekte/interzero)', [], 'de'), '')
   assert.equal(pruneDeadCaseLinks('[Tourengenie](/en/projects/tourengenie)', ['tourengenie'], 'en'), '[Tourengenie](/en/projects/tourengenie)')
 })

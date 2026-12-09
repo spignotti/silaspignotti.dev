@@ -1,0 +1,16 @@
+<svg class="figure-svg fig-cover" width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect class="fig-cover-bg" width="1600" height="900"/>
+  <path class="fig-cover-hair-t" d="M100 0V900M200 0V900M300 0V900M400 0V900M500 0V900M600 0V900M700 0V900M800 0V900M900 0V900M1000 0V900M1100 0V900M1200 0V900M1300 0V900M1400 0V900M1500 0V900M0 100H1600M0 200H1600M0 300H1600M0 400H1600M0 500H1600M0 600H1600M0 700H1600M0 800H1600"/>
+  <rect class="fig-dot" x="270" y="600" width="60" height="200" rx="6"/>
+  <rect class="fig-bar" x="370" y="500" width="60" height="300" rx="6"/>
+  <rect class="fig-bar" x="470" y="550" width="60" height="250" rx="6"/>
+  <rect class="fig-dot" x="570" y="400" width="60" height="400" rx="6"/>
+  <rect class="fig-bar" x="670" y="450" width="60" height="350" rx="6"/>
+  <rect class="fig-bar" x="770" y="300" width="60" height="500" rx="6"/>
+  <rect class="fig-dot" x="870" y="350" width="60" height="450" rx="6"/>
+  <rect class="fig-bar" x="970" y="200" width="60" height="600" rx="6"/>
+  <rect class="fig-bar" x="1070" y="250" width="60" height="550" rx="6"/>
+  <rect class="fig-dot" x="1170" y="100" width="60" height="700" rx="6"/>
+  <rect class="fig-bar-acc" x="1270" y="200" width="60" height="600" rx="6"/>
+  <path class="fig-cover-flow fig-draw" pathLength="1" d="M300 540L600 400L900 300L1300 150"/>
+</svg>

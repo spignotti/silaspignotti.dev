@@ -31,6 +31,7 @@ const small = await getSmallProjects(lang)
     <div class="cards" style="margin-top:40px">
       {cases.map((project, index) => <ProjectCard project={project} lang={lang} lead={index === 0} />)}
     </div>
+    {small.length > 0 && (
     <div class="further">
       {intro.furtherTitle && <h2>{headingNbsp(intro.furtherTitle)}</h2>}
       {small.map((item) => (
@@ -44,5 +45,6 @@ const small = await getSmallProjects(lang)
         </div>
       ))}
     </div>
+    )}
   </div>
 </Layout>

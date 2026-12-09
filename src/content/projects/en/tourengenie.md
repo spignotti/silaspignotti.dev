@@ -19,8 +19,8 @@ keyFigures:
   - value: "about 50 %"
     label: "more maintenance jobs per route"
 figures:
-  - { n: 1, shot: "tourengenie/planning", alt: "Tourengenie planning view for December: on the left the month's tours by status, on the right tour 3 with six stops, driving and arrival times. Five stops are confirmed and locked, one is still open.", caption: "The planning view: tour 3 is being agreed with customers; five of six appointments are confirmed and fixed.", section: "The solution" }
-  - { n: 2, shot: "tourengenie/reschedule", alt: "Dialog for moving an appointment at Hotel Seidel, currently Friday 4 December on tour 4. The recommendation is Thursday 3 December on the existing tour 5 with one minute of extra driving. The other days in the two weeks would each need a new tour with 66 to 76 minutes of extra driving.", caption: "Moving an appointment: Tourengenie suggests days and tours and shows the extra driving time for each option.", section: "The solution" }
+  - { n: 1, shot: "tourengenie/reschedule", alt: "Dialog for moving an appointment at Hotel Seidel, currently Friday 4 December on tour 4. The recommendation is Thursday 3 December on the existing tour 5 with one minute of extra driving. The other days in the two weeks would each need a new tour with 66 to 76 minutes of extra driving.", caption: "Moving an appointment: Tourengenie suggests days and tours and shows the extra driving time for each option.", section: "A plan that keeps up" }
+  - { n: 2, shot: "tourengenie/planning", alt: "Tourengenie planning view for December: on the left the month's tours by status, on the right tour 3 with six stops, driving and arrival times. Five stops are confirmed and locked, one is still open.", caption: "The planning view: tour 3 is being agreed with customers; five of six appointments are confirmed and fixed.", section: "Software that adapts" }
 ---
 
 ## The problem
@@ -33,9 +33,13 @@ There is plenty of route planning software, and still the business used none. Th
 
 Route planning itself is a solved problem, a vehicle routing problem with time windows and capacities. For that I use the open-source solver PyVRP. My work is in what was missing around it.
 
-**The plan keeps up.** The dispatcher agrees the appointments by phone. If a date does not suit a customer, the software suggests the next best one during the call and then replans everything that is not yet confirmed. Confirmed appointments keep their day and their time window. This way the monthly plan stays current until the last call.
+## A plan that keeps up
 
-**The software adapts to the business.** Vehicles, equipment types, intervals, opening hours and the way appointments are agreed are set by the business itself. Before another business starts, I go through its process with them and build what is still missing.
+The dispatcher agrees the appointments by phone. If a date does not suit a customer, the software suggests the next best one during the call and then replans everything that is not yet confirmed. Confirmed appointments keep their day and their time window. This way the monthly plan stays current until the last call.
+
+## Software that adapts
+
+Vehicles, equipment types, intervals, opening hours and the way appointments are agreed are set by the business itself. Before another business starts, I go through its process with them and build what is still missing.
 
 ## Result
 

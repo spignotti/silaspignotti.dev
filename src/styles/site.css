@@ -69,18 +69,16 @@ p { text-wrap: pretty; }
 .hero-canvas { display: block; width: 100%; aspect-ratio: 1; max-height: 64svh; pointer-events: none; }
 .hero-copy { padding: 28px var(--page-pad) 8px; }
 .hero-name { font-size: clamp(48px, 8.6vw, 112px); line-height: 0.95; letter-spacing: -0.05em; margin-bottom: 20px; margin-left: -0.04em; }
-.hero-source { padding: 0 var(--page-pad) 16px; font-size: 11px; line-height: 1.4; color: var(--color-muted); }
 .hero-lead { font-size: var(--text-lead); line-height: var(--leading-lead); max-width: 34em; }
 @media (min-width: 768px) {
   .hero { height: min(100svh, 860px); }
   .hero-pin { height: 100%; }
   .hero-canvas { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; max-height: none; }
   .hero-copy { position: absolute; left: var(--page-pad); bottom: 48px; padding: 0; }
-  .hero-source { position: absolute; right: var(--page-pad); bottom: 12px; padding: 0; }
   .hero-name { width: max-content; max-width: calc(100vw - 2 * var(--page-pad)); }
   .hero-lead { max-width: 32em; }
 }
-@media (min-width: 1280px) { .hero-copy { left: calc((100vw - var(--container)) / 2); } .hero-source { right: calc((100vw - var(--container)) / 2); } }
+@media (min-width: 1280px) { .hero-copy { left: calc((100vw - var(--container)) / 2); } }
 
 .section { padding-block: var(--section-gap); }
 .anchor-host { position: relative; }
@@ -181,6 +179,7 @@ p { text-wrap: pretty; }
 .cs-meta { display: grid; gap: 20px; padding-block: 32px; border-bottom: 1px solid var(--color-border); }
 .cs-meta dt { font-size: 12px; color: var(--color-muted); margin-bottom: 4px; }
 .cs-meta dd { margin: 0; font-size: 15px; line-height: 1.5; }
+.cs-meta dd:has(a) { display: flex; flex-wrap: wrap; gap: 6px 24px; }
 .badge { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: var(--radius-full); border: 1px solid var(--color-border); font: 500 12px var(--font-mono); }
 .badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent); }
 @media (min-width: 768px) { .cs-meta { grid-template-columns: 2fr 1fr 1fr; gap: 24px; } }
@@ -202,6 +201,7 @@ p { text-wrap: pretty; }
   .cs-sec .cs-main { grid-column: 4 / span 9; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 24px; align-content: start; }
   .cs-sec .cs-prose { grid-column: 1 / span 7; }
   .cs-sec .fig { grid-column: 1 / span 9; }
+  .cs-sec .fig:has(.shot-art) { grid-column: 1 / span 7; }
 }
 
 .fig { margin-block: 16px 8px; min-width: 0; }

@@ -9,7 +9,7 @@
   <text class="fig-t-sm" x="12" y="86">Berlin geodata</text>
   <rect class="fig-box-quiet" x="0.8" y="102.8" width="138.5" height="26.5" rx="6"/>
   <text class="fig-t-sm" x="12" y="120">ERA5-Land</text>
-  <path class="fig-ln" d="M140 14H152M140 48H152M140 82H152M140 116H152M152 14V116M152 65H167"/>
+  <path class="fig-ln" d="M140 14H152M140 48H152M152 14V65H167M140 82H158M140 116H158"/>
   <path class="fig-head-muted" d="M172 65l-7 -4.5v9z"/>
   <rect class="fig-focus-ring" x="472" y="21" width="128" height="64" rx="6"/>
   <rect class="fig-focus-ring" x="466" y="27" width="128" height="64" rx="6"/>
@@ -37,7 +37,7 @@
   <rect class="fig-box" x="340.8" y="136.8" width="246.5" height="52.5" rx="6"/>
   <text class="fig-t-b" x="356" y="158">Context</text>
   <text class="fig-t-s" x="356" y="177">morphology, shadows, weather</text>
-  <path class="fig-ln" d="M70 130V163H333"/>
+  <path class="fig-ln" d="M158 82V163H333"/>
   <path class="fig-head-muted" d="M338 163l-7 -4.5v9z"/>
   <path class="fig-ln" d="M524 136V105"/>
   <path class="fig-head" d="M524 98l-4.5 7h9z"/>

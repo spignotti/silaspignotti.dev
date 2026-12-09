@@ -9,7 +9,7 @@ description: "Ich beantworte räumliche Fragen mit Geodaten und Satellitendaten,
 
 Geodaten, Automatisierung und Softwareentwicklung in Berlin.
 
-## Bereiche
+## Schwerpunkte
 
 ## Projekte
 
@@ -18,8 +18,6 @@ Geodaten, Automatisierung und Softwareentwicklung in Berlin.
 Ich habe Stadt- und Regionalplanung an der TU Berlin studiert und dort gelernt, räumliche Fragen zu stellen. Mehr noch hat mich interessiert, wie man sie mit Daten beantwortet, und so bin ich zur Geoinformation an die Berliner Hochschule für Technik gekommen. Das Studium schließe ich Anfang 2027 ab.
 
 Daraus ist meine Arbeitsweise geworden: ein Problem erst verstehen, es in Bausteine zerlegen und die Lösung dann selbst bauen, ob als Analyse, als Automatisierung oder als Software. Neben dem Studium arbeite ich als Werkstudent in der Datenanalyse bei Interzero und entwickle und betreibe selbstständig eine Software, mit der Betriebe ihre Touren planen.
-
-[LinkedIn](https://www.linkedin.com/in/silas-pignotti/)
 
 ## Kontakt
 

@@ -1,13 +1,13 @@
 ---
 lang: "de"
-slug: "kpi-reference"
-kind: "small"
+slug: "interzero"
+kind: "case"
 order: 4
-title: "Kennzahlen und Mengenprognose"
-seoTitle: "Kennzahlen und Mengenprognose für Interzero · Silas Pignotti"
+title: "Datenanalyse bei Interzero"
+seoTitle: "Datenanalyse bei Interzero: Kennzahlen und Mengenprognose · Silas Pignotti"
 description: "Für Interzero habe ich die Rechenlogik für Kennzahlen und eine Mengenprognose entwickelt, die heute in der Webanwendung der Kunststoffsortierung läuft."
 role: "Werkstudent Datenanalyse"
-period: "seit 2025"
+period: "seit Mai 2025"
 status: "ongoing"
 year: 2026
 links: []

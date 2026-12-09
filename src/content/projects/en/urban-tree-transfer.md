@@ -5,7 +5,7 @@ kind: "case"
 order: 3
 title: "Urban Tree Transfer"
 seoTitle: "Urban Tree Transfer: Tree genus recognition with Sentinel-2 from Berlin to Leipzig · Silas Pignotti"
-description: "I tested whether a model trained in Berlin could recognise tree genera in Leipzig from Sentinel-2 data and how much local data it needed."
+description: "A study of how well a model trained in Berlin recognises tree genera in Leipzig from Sentinel-2 data, and how much local data makes up the difference."
 role: "Geospatial data preparation, model training and evaluation"
 period: "2025 to March 2026"
 status: "completed"

@@ -1,13 +1,13 @@
 ---
 lang: "en"
-slug: "kpi-reference"
-kind: "small"
+slug: "interzero"
+kind: "case"
 order: 4
-title: "Metrics and volume forecasting"
-seoTitle: "Metrics and volume forecasting for Interzero · Silas Pignotti"
+title: "Data analysis at Interzero"
+seoTitle: "Data analysis at Interzero: Metrics and volume forecasting · Silas Pignotti"
 description: "For Interzero I developed the calculation logic for metrics and a volume forecast that now runs in the web application of its plastics sorting business."
 role: "Working student in data analysis"
-period: "since 2025"
+period: "since May 2025"
 status: "ongoing"
 year: 2026
 links: []
