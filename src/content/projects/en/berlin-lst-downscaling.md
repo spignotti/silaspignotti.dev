@@ -5,12 +5,14 @@ kind: "case"
 order: 2
 title: "Master's thesis · Berlin heat at 10 m"
 seoTitle: "Master's thesis: Berlin land surface temperature from 100 m to 10 m · Silas Pignotti"
-description: "In my master's thesis, I test which urban data help a deep learning model downscale land surface temperature in Berlin from 100 m to 10 m."
+description: "In my master's thesis I study which information about the city a deep learning model needs to refine land surface temperature in Berlin from 100 m to 10 m."
 role: "Preparing geospatial data, training and evaluating models"
 period: "2026, submission in December 2026"
 status: "ongoing"
 year: 2026
-links: []
+links:
+  - label: "Code on GitHub"
+    href: "https://github.com/spignotti/berlin-lst-10m"
 keyFigures:
   - value: "100 m → 10 m"
     label: "Resolution"
@@ -19,68 +21,37 @@ keyFigures:
   - value: "27"
     label: "Model runs in the ablation"
 figures:
-  - { n: 1, file: "berlin-lst-downscaling/data-flow", caption: "From source data through the feature stack to temperature at 10 m.", section: "Data pipeline" }
-  - { n: 2, file: "berlin-lst-downscaling/pseudo-pairs", caption: "The model learns to downscale from 1000 m to 100 m and applies what it learns to go from 100 m to 10 m. I evaluate it at 100 m.", section: "Pseudo-pair design" }
-  - { n: 3, file: "berlin-lst-downscaling/ablation", caption: "The nine ablation variants. I keep the model fixed and vary only the inputs and, in stage 5, the training target.", section: "Ablation" }
-  - { n: 4, file: "berlin-lst-downscaling/season-map", caption: "Land surface temperature difference from the mean of each overpass, May to September 2025, at 10 m. Preliminary, master's thesis status (not yet reviewed).", section: "Maps" }
+  - { n: 1, file: "berlin-lst-downscaling/data-flow", caption: "From source data through the feature stack to temperature at 10 m.", section: "The approach" }
+  - { n: 2, file: "berlin-lst-downscaling/ablation", caption: "The nine ablation variants. I keep the model fixed and vary only the inputs and, in stage 5, the training target.", section: "The evaluation" }
+  - { n: 3, file: "berlin-lst-downscaling/season-map", caption: "Land surface temperature difference from the mean of each overpass, May to September 2025, at 10 m. Preliminary, master's thesis status (not yet reviewed).", section: "What comes out" }
 ---
 
-## Background
+## The question
 
-The Landsat satellites measure land surface temperature at a resolution of about 100 m. This is too coarse to show differences within Berlin's city blocks and streets. At that scale, temperature depends on where buildings and trees stand, which surfaces are sealed and where shadows fall.
+The Landsat satellites measure the temperature of the land surface on a grid of about 100 m. For urban planning this is too coarse, because whether a place gets hot in summer is decided between buildings, trees and sealed surfaces. These structures are known at 10 m, the temperature is not.
 
-Sentinel-2 imagery and Berlin's geospatial data show these features on a 10 m grid. Independent measurements of land surface temperature at this resolution are unavailable.
+I therefore study which information about the city a model needs to refine the measurement, and how far the resulting maps can be trusted.
 
-## Research question
+## The approach
 
-I test which urban data help a model derive a 10 m map from temperature measurements at 100 m. This increase in spatial resolution is called downscaling. I examine the contribution of buildings, vegetation, shadows and weather. I also test a temperature-sensitive training method that explicitly takes temperature patterns into account during learning.
+The basis is the thermal imagery of Landsat 8 and 9 from the warm seasons 2017 to 2025. Added to this are Sentinel-2 images, buildings and vegetation heights from Berlin's geodata, imperviousness, the shadows at the time of each overpass and the weather of the preceding days, all on a common 10 m grid.
 
-The model produces temperature maps at 10 m. In the test, urban context improves the predictions. The difference is larger in areas the model never saw during training. To compare the maps with the measurements, I aggregate them back to 100 m.
+Because there is no measured temperature at 10 m that a model could learn from, it learns one level coarser. A residual U-Net receives the Landsat measurement as a 1 km mean and predicts the deviation from it. In training, this prediction is averaged to 100 m and compared with the actual measurement. In application it stays at 10 m.
 
-## Data pipeline
+## The evaluation
 
-I use thermal imagery from Landsat 8 and 9 for land surface temperature. I also use Sentinel-2 imagery and Berlin's 3D building data at LoD2, a level of detail that includes roof shapes. I derive shadows and the sky view factor from the building data. The sky view factor describes how much of the sky is visible from a given location.
+To measure what each kind of data contributes, I leave out groups of inputs while keeping the architecture fixed, and compare the result with a random forest and with the unrefined measurement. The model is trained on the years up to 2023 and selected on 2024, and I opened the year 2025 exactly once for the test.
 
-I add vegetation height, surface sealing and weather data from ERA5-Land, a weather reanalysis. I align all data to the same 10 m grid in the EPSG:25833 coordinate reference system. For training and evaluation, I use imagery from the warm season, from May to September, in the years 2017 to 2025.
+With a split by years, however, the model has already seen every city block. A spatial holdout and a spatial cross-validation are therefore added. I assess differences between models across several initialisations and with a paired bootstrap.
 
-I record the data in a STAC catalogue that lists spatial datasets and their metadata. The metadata include information about where the data came from. A manifest specifies which data the pipeline processes. Validation scripts check the preprocessing. I can repeat the preprocessing with the same manifest. I run training on Vertex AI in Google Cloud.
+## What comes out
 
-## Pseudo-pair design
+The model produces 10 m maps of land surface temperature for Berlin from the summers of 2025 and 2026, as a first time series. They are meant to show planners where the city heats up.
 
-Because temperature measurements at 10 m are unavailable, I train the model one resolution level coarser. I aggregate the Landsat measurements to 1000 m and use this grid as the input. I use the Landsat measurements at 100 m as the target. At this scale, the model can learn from measured temperatures how temperature varies within the coarser grid cells.
+## Limits
 
-To produce the maps, I use the measurements at 100 m as the input and have the model estimate values at 10 m. This assumes that what the model learns from 1000 m to 100 m also applies to the step from 100 m to 10 m. For evaluation, I average the predicted values back onto the exact 100 m grid. I then compare them with the Landsat measurements.
-
-## Split by year
-
-I train on data from 2017 to 2023. I use data from 2024 for validation. I use these data to assess my modelling choices. I hold back 2025 for testing. I accessed the test set once, after I had finalised all decisions.
-
-## Ablation
-
-In the ablation, I add or remove groups of input data to measure their contribution. I use the same 2D U-Net in all nine variants. This neural network processes patterns in the grids at several resolutions. I train each variant with three seeds. A seed determines the sequence of random numbers for a run. This gives me 27 model runs.
-
-For the baseline, I upsample the coarse temperature measurements directly to the finer grid. I also compare the U-Net with a random forest, which estimates temperature using predictions from many decision trees.
-
-## Statistics
-
-I use a paired bootstrap across scenes. I sample scenes with replacement and compare the models on the same sampled scenes each time. I repeat this 10,000 times. Before the evaluation, I define the criterion for deciding whether a difference is statistically reliable.
-
-I also evaluate the models using a spatial holdout. I exclude areas from training and evaluate the predictions for those areas separately. This lets me check how the models perform in places they never saw during training.
-
-## Results
-
-The U-Net is substantially more accurate than naive upsampling and the random forest. In the test year, urban context gives a small, statistically reliable improvement. Building structure, weather and a separate group of indices derived from red and near-infrared bands contribute to the result. The NDVI and NDWI indices for vegetation and water provide no further improvement. I find no statistically reliable benefit from temperature-sensitive training.
-
-Urban context helps substantially more in areas the model never saw during training. The split by year alone does not reveal this difference.
-
-## Maps
-
-I produced temperature maps at 10 m for 39 scenes from 2025 and 42 scenes from the 2026 warm season. The model did not see the 2026 imagery during training or testing. I also produced difference maps. They show where the estimated temperature changes when I include urban context in the model.
-
-## Limitations
-
-The evaluation checks agreement with Landsat at 100 m. Different temperature patterns at 10 m can give the same value when averaged back to 100 m. Without independent temperature measurements at 10 m, I cannot validate individual values at this resolution. The transfer to the finer scale remains an assumption.
+There is no independent measurement at 10 m. The maps agree with Landsat at 100 m and their patterns are plausible, but they are not validated at 10 m. Whether they can be used to assess the effect of individual measures remains a question for later.
 
 ## Status
 
-I will submit my master's thesis in December 2026. The numerical results will follow after submission.
+I will submit the thesis at the end of December 2026. The results will be published here once it has been assessed. The code is already public on [GitHub](https://github.com/spignotti/berlin-lst-10m).
