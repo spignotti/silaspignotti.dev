@@ -23,68 +23,32 @@ keyFigures:
   - value: "25 to 50%"
     label: "Share of local data at which transfer helps"
 figures:
-  - { n: 1, file: "urban-tree-transfer/spatial-blocks", caption: "With a random split, the test set includes trees near those used for training. Spatial blocks separate training and test data.", section: "Pipeline and spatial blocks" }
-  - { n: 2, file: "urban-tree-transfer/transfer", caption: "Weighted F1 for XGBoost in Leipzig by share of local training data, compared with training from scratch and the Berlin test result.", section: "Test set results" }
+  - { n: 1, file: "urban-tree-transfer/spatial-blocks", caption: "With a random split, the test set includes trees near those used for training. Spatial blocks separate training and test data.", section: "The approach" }
+  - { n: 2, file: "urban-tree-transfer/transfer", caption: "Weighted F1 for XGBoost in Leipzig by share of local training data, compared with training from scratch and the Berlin test result.", section: "The result" }
 ---
 
-## Background
+## The question
 
-Many cities have no tree cadastre. Mapping trees in the field is expensive. A model can recognise tree genera from satellite data, but its performance drops when it moves to another city. The size of this drop in tree genus recognition had yet to be measured systematically.
+Many cities have no tree register, and mapping trees on the ground is expensive. Tree genera can also be recognised from satellite data, but a model loses quality as soon as it moves to another city. I wanted to know how large this loss is and how much local data it takes to make up for it. To find out, I trained a model in Berlin and tested it in Leipzig.
 
-## Research question
+## The approach
 
-I trained a model on data from Berlin and tested it in Leipzig. First, I measured how well it recognised tree genera there without additional training data. Then I used different amounts of data from Leipzig to see how much of the loss I could recover.
+The tree registers of both cities provide the genus as the target class, about 780,000 trees in 17 classes after quality filtering. The features come from Sentinel-2 monthly composites of one year. To match each tree with the right pixel, I correct its position to the crown using a canopy height model.
 
-## Summary of results
+Neighbouring trees are similar, and a random split would test the model on the neighbours of its training trees. Training and test data are therefore separated into spatial blocks, in the cross-validation as well.
 
-Without local data, the Berlin model performed about half as well in Leipzig. It performed better than a model trained from scratch mainly when I had a quarter to half of the Leipzig data for further training.
+I compared random forest, XGBoost, a 1D CNN and TabNet: first in Berlin, then in zero-shot transfer to Leipzig, and finally with fine-tuning on 10 to 100% of the Leipzig data.
 
-## Data
+## The result
 
-I combined the tree cadastres from Berlin and Leipzig. The Berlin cadastre contains 905,132 trees, and the Leipzig cadastre contains 167,867. After quality filtering, 782,022 trees remained for the analysis. I use the genus recorded in the cadastre as the target class for the model. I distinguish 17 genus classes.
+In Berlin, XGBoost reaches a weighted F1 of 0.75. Without local data, 0.38 of that remains in Leipzig. With a quarter of the Leipzig data the score rises to 0.57, with half to 0.66. With all the data, a model trained from scratch in Leipzig is on par. Transfer therefore pays off mainly at 25 to 50% of local data, which gives a city without a register an idea of how much mapping it needs.
 
-The satellite data come from Google Earth Engine. I use Sentinel-2 monthly composites for 2021, which combine several observations per month into a single image. I use cloud masking to exclude parts of the images that clouds cover. I calculate vegetation indices from the satellite data by combining different spectral bands into metrics for vegetation.
+Class balancing mattered more than the choice of model. It improves the result in Berlin by about 18 percentage points, but it also widens the transfer gap.
 
-To match each tree to the satellite image, I adjust the position from the cadastre to the tree crown. I derive a canopy height model from elevation models to represent crown height above the ground. I use the adjusted position to assign each tree the values of one pixel.
+## Limits
 
-## Pipeline and spatial blocks
-
-I implemented the processing pipeline as a Python package with tests. The package lets me repeat the workflow from raw data to evaluation. During feature selection, I decide which of the calculated features to use in the model.
-
-Neighbouring trees tend to be similar. Because of this spatial autocorrelation, a random split can place similar trees in both the training and validation sets. The result then depends in part on how many trees from the same area the model saw during training.
-
-I therefore divide the data into spatial blocks of 1200 m. In block cross-validation, I hold out entire blocks for validation and train on the remaining blocks. I also split the training and test data by block. I leave the test set unfiltered.
-
-## Models and experiments
-
-I compare four models. Random Forest combines the predictions of many decision trees. XGBoost adds trees one at a time to correct errors in the predictions made so far. The 1D CNN uses filters to find patterns in a sequence of input values. TabNet selects which features to use for prediction when it processes tabular data. I use an automated search to choose the settings that must be fixed before training, called hyperparameters.
-
-First, I optimise the models in Berlin. Then I examine domain shift, which is the change in the data when moving to another city. I test this through zero-shot transfer by applying the Berlin model in Leipzig without using local training data.
-
-In the third experiment, I adapt the pretrained model to Leipzig through fine-tuning on local data. I use 10%, 25%, 50% and 100% of the Leipzig data. For comparison, I train a model from scratch in Leipzig. This lets me assess the benefit of pretraining in Berlin at different shares of local data.
-
-## Hypotheses
-
-I defined the hypotheses before the experiments and tested them statistically. The results supported one hypothesis. Recognition performance dropped by different amounts for different genera when I moved the model to Leipzig.
-
-I rejected another hypothesis. Spectral separability, which measures how well satellite signals distinguish genera, did not predict transfer performance.
-
-## Test set results
-
-I use weighted F1 for the evaluation. It accounts for how often predictions for a genus are correct and how many of its trees the model finds. More common genera carry more weight in the overall score.
-
-In Berlin, XGBoost reaches a weighted F1 of 0.75. With zero-shot transfer to Leipzig, the score drops to 0.38. Fine-tuning with 10% of the Leipzig data raises it to 0.50, with 25% to 0.57 and with 50% to 0.66. With 100%, the pretrained model reaches 0.77. Training from scratch in Leipzig reaches 0.79.
-
-With all the Leipzig data, training from scratch performs about as well as fine-tuning. The practical benefit of transfer occurs at intermediate shares of 25 to 50% of local data. For a city without a tree cadastre, this gives an indication of how much field survey work it needs.
-
-Class balancing, where I balance the influence of genera with different frequencies during training, improved the score by around 18 percentage points. It had a larger effect than the choice of model. In Berlin, class balancing improves the result. It also widens the transfer gap, which is the difference between the results in Berlin and Leipzig.
-
-## Limitations
-
-The analysis covers one year and two cities with the same climate. I distinguish trees at genus level. I analyse a single pixel for each tree.
-
-I use the genus labels from the cadastres without checking them. Label noise from incorrect genus labels can distort the measured transfer gap.
+The evaluation covers one year and two cities in the same climate, at genus level and with one pixel per tree. I take the genera from the registers as they are, so wrong entries can distort the measured gap.
 
 ## Status
 
-I completed the project in March 2026. The report is available in English as a PDF.
+The project was completed in March 2026. The method and all results are in the [report (PDF)](/projects/urban-tree-transfer/report.pdf), and the code is on [GitHub](https://github.com/spignotti/urban-tree-transfer).
