@@ -13,9 +13,9 @@ I am the controller, Silas Pignotti, Berlin. Address and e-mail are in the [lega
 
 ## Hosting and server logs
 
-The site is hosted on GitHub Pages (GitHub, Inc., USA). When the site is opened, the host processes the IP address and the time of access in order to deliver the site and for security. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in a secure, working site).
+The site is hosted by Cloudflare (Cloudflare, Inc., USA). When the site is opened, the host processes the IP address and the time of access in order to deliver the site and for security. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in a secure, working site).
 
-For GitHub Pages, GitHub's Data Protection Agreement applies as part of the GitHub terms of service. GitHub is certified under the EU-US Data Privacy Framework; the transfer to the USA is based on this adequacy decision (Art. 45 GDPR).
+A data processing agreement (Data Processing Addendum) with Cloudflare applies as part of its terms of service. According to Cloudflare, it is certified under the EU-US Data Privacy Framework; the transfer to the USA is based on this adequacy decision (Art. 45 GDPR).
 
 ## No cookies, no tracking
 

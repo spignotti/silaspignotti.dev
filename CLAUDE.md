@@ -1,6 +1,6 @@
 # silaspignotti.dev
 
-Personal site at https://silaspignotti.dev. Static Astro site on GitHub Pages.
+Personal site at https://silaspignotti.dev. Static Astro site on Cloudflare Workers; a push to `main` is live.
 
 ## Content
 
@@ -9,11 +9,11 @@ This repository is the only source for all site copy: pages in `src/content/page
 - A project is published when its file exists in `src/content/projects/`. Projects that are not on the site have no file here.
 - Small repo, but `main` is live: a visible change is built on a side branch and goes live only after Silas has seen it (screenshots).
 - German at `/`, English at `/en/`. One file per language with the same slug.
-- Voice: sober and factual, first person, no slogans, no numbers in the hero, no em dashes; see .claude/skills/portfolio-writer. Publish steps live in `site-deploy`.
+- Copy is written by skill `texte` with the voice file `~/work/bereiche/beruf-stimme.md`; the approved texts here set the sound.
 
 ## Stack
 
-Astro 5, Tailwind CSS 4, content collections, GitHub Pages. Static-first. Add a client script only when a page needs it. Do not add React unless a tiny inline script cannot do the job.
+Astro 5, Tailwind CSS 4, content collections, Cloudflare Workers. Static-first. Add a client script only when a page needs it. Do not add React unless a tiny inline script cannot do the job.
 
 Domain, mail and Search Console: `docs/domain.md`. Copy lives only in `src/content/`. Visual tokens live in `src/styles/tokens.css` (Personal Brand Guide v1.1, 06.11.2026). Visuals follow `docs/design-spec.md` and `docs/style.md`.
 

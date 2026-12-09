@@ -13,9 +13,9 @@ Verantwortlicher bin ich, Silas Pignotti, Berlin. Anschrift und E-Mail stehen im
 
 ## Hosting und Server-Logfiles
 
-Die Website wird auf GitHub Pages gehostet (GitHub, Inc., USA). Beim Aufruf verarbeitet der Hoster die IP-Adresse und den Zeitpunkt des Zugriffs, um die Website auszuliefern und für die Sicherheit. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, funktionierenden Website).
+Die Website wird bei Cloudflare gehostet (Cloudflare, Inc., USA). Beim Aufruf verarbeitet der Hoster die IP-Adresse und den Zeitpunkt des Zugriffs, um die Website auszuliefern und für die Sicherheit. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, funktionierenden Website).
 
-Für GitHub Pages gilt das Data Protection Agreement von GitHub als Teil der GitHub-Nutzungsbedingungen. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung in die USA stützt sich auf diesen Angemessenheitsbeschluss (Art. 45 DSGVO).
+Mit Cloudflare besteht ein Vertrag zur Auftragsverarbeitung (Data Processing Addendum) als Teil der Nutzungsbedingungen. Cloudflare ist nach eigenen Angaben unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung in die USA stützt sich auf diesen Angemessenheitsbeschluss (Art. 45 DSGVO).
 
 ## Keine Cookies, kein Tracking
 
