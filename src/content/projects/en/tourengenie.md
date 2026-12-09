@@ -25,7 +25,7 @@ figures:
 
 ## The problem
 
-A small maintenance business in Berlin looks after equipment at its customers' sites, many of them restaurants. It has to be serviced at fixed intervals. Every month this turns into a plan: which units are due, which vehicle goes there, and when someone is actually on site at the customer. The office built this plan with paper notes and lists.
+A maintenance business in Berlin looks after equipment at its customers' sites, many of them restaurants. It has to be serviced at fixed intervals. Every month this turns into a plan: which units are due, which vehicle goes there, and when someone is actually on site at the customer. The office built this plan with paper notes and lists.
 
 There is plenty of route planning software, and still the business used none. The large systems expect the business to adapt to their process. The smaller ones plan a day, but not a month in which every appointment still has to be agreed with the customer.
 

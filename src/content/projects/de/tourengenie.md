@@ -25,7 +25,7 @@ figures:
 
 ## Das Problem
 
-Ein kleiner Berliner Wartungsbetrieb betreut Anlagen bei seinen Kunden, viele davon in der Gastronomie. Sie müssen in festen Intervallen gewartet werden. Jeden Monat entsteht daraus ein Plan: welche Anlagen fällig sind, welches Fahrzeug sie anfährt und wann beim Kunden überhaupt jemand da ist. Das Büro hat diesen Plan mit Zetteln und Listen gebaut.
+Ein Berliner Wartungsbetrieb betreut Anlagen bei seinen Kunden, viele davon in der Gastronomie. Sie müssen in festen Intervallen gewartet werden. Jeden Monat entsteht daraus ein Plan: welche Anlagen fällig sind, welches Fahrzeug sie anfährt und wann beim Kunden überhaupt jemand da ist. Das Büro hat diesen Plan mit Zetteln und Listen gebaut.
 
 Software für Tourenplanung gibt es reichlich, und trotzdem nutzte der Betrieb keine. Die großen Systeme verlangen, dass sich der Betrieb ihrem Ablauf anpasst. Die kleineren planen einen Tag, aber keinen Monat, in dem jeder Termin erst noch mit dem Kunden abgestimmt wird.
 
