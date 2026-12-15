@@ -38,6 +38,8 @@ const { lang, path, title, description, current, alternate, imagePath, ogType, r
     </main>
     <SiteFooter lang={lang} />
     <slot name="jsonld" />
+    <!-- Cloudflare Web Analytics -->
+    <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a4a2d3b494bc43489b4d893e51e4c05f"}'></script>
   </body>
 </html>
 {motion && (
