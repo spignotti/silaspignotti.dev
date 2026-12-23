@@ -18,7 +18,7 @@ Not legal advice. Operator: Silas Pignotti, sole proprietor (Einzelunternehmer),
 - Profiles (LinkedIn, GitHub) used for business link to the imprint.
 
 ## Open
-- Whether a private Gmail account is acceptable for client mail (no Art. 28 contract; Workspace has one). Planned: Workspace once the first new client signs.
+- Whether a private Gmail account is acceptable for client mail (no Art. 28 contract; Workspace has one). Planned: Workspace when the first Tourengenie clients pay (from March 2027).
 - DPF challenge (Latombe) pending at the CJEU.
 - DINO approval and "freiberuflich" wording: check against the About page.
 
