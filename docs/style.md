@@ -58,6 +58,12 @@ Geist for UI and text. Geist Mono for code, numbers, years and raster labels. We
 
 Wordmark is the name, Silas Pignotti. Favicon is an S in Geist SemiBold. No globe, no SP monogram.
 
+References for the direction: Apple, xAI/Grok, Cursor, Vercel, Linear. Tone: direct, technical, honest, no slogans. The same look applies to personal and business documents and applications, not to Tourengenie.
+
+Documents (letters, CV, PDFs): always light, white paper, graphite text, terracotta for links and accents.
+
+Mirror of the tokens in Claude (tokens, fonts, brand book): https://claude.ai/artifact/9KchpEy81a8smX49fnSJnu. On a difference this repo wins.
+
 ## Formats
 
 | Asset | Ratio / size | Notes |
