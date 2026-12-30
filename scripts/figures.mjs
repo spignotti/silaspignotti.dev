@@ -1,5 +1,5 @@
 // Writes the diagram and chart figures for tourengenie, berlin-lst-downscaling and
-// urban-tree-transfer (DE + EN) and the non-raster covers into src/assets/figures.
+// urban-tree-transfer, social-studio (DE + EN) and the non-raster covers into src/assets/figures.
 // Geometry is authored here by hand; the script only swaps the language strings.
 // Usage: node scripts/figures.mjs .
 import fs from 'node:fs'
@@ -432,6 +432,77 @@ const write = (p, s) => { fs.mkdirSync(path.dirname(F(p)), { recursive: true });
   }
 }
 
+// ======================= social-studio/workflow =======================
+{
+  const L = {
+    de: {
+      title: 'Der Ablauf in Social Studio',
+      desc: 'Vier Kästen von links nach rechts: Redaktionsplan, Content-Pipeline, Multi-Channel-Publishing, Analytics. Unter dem Publishing stehen die Plattformen Instagram, Facebook, YouTube und TikTok. Ein Pfeil führt von Analytics unten zurück zum Redaktionsplan, beschriftet: Kennzahlen für die nächste Planung. Hervorgehoben ist die Content-Pipeline.',
+      stages: [['Redaktionsplan'], ['Content-Pipeline'], ['Multi-Channel-', 'Publishing'], ['Analytics']],
+      back: 'Kennzahlen für die nächste Planung',
+    },
+    en: {
+      title: 'The workflow in Social Studio',
+      desc: 'Four boxes from left to right: editorial plan, content pipeline, multi-channel publishing, analytics. Below publishing are the platforms Instagram, Facebook, YouTube and TikTok. An arrow leads from analytics back to the editorial plan, labelled: metrics for the next plan. The content pipeline is highlighted.',
+      stages: [['Editorial plan'], ['Content pipeline'], ['Multi-channel', 'publishing'], ['Analytics']],
+      back: 'Metrics for the next plan',
+    },
+  }
+  for (const [lang, t] of Object.entries(L)) {
+    const p = [], w = 174, xs = [0, 222, 444, 666], cy = 36
+    t.stages.forEach((lines, i) => {
+      p.push(box(xs[i], 4, w, 64, i === 1 ? 'fig-focus' : 'fig-box'))
+      p.push(label(xs[i] + w / 2, cy, lines, i === 1 ? 'fig-t-on' : 'fig-t'))
+      if (i < 3) p.push(arrow(xs[i] + w, xs[i + 1], cy))
+    })
+    p.push(`<path class="fig-ln" d="M531 71V93"/>`)
+    p.push(box(444, 94, w, 56, 'fig-box-quiet'))
+    p.push(label(531, 122, ['Instagram · Facebook', 'YouTube · TikTok'], 'fig-t-sm', 18))
+    p.push(`<path class="fig-ln" d="M753 71V188H87V79"/>`)
+    p.push(`<path class="fig-head-muted" d="M87 72l-4.5 7h9z"/>`)
+    p.push(`<text class="fig-t-s" x="265" y="180" text-anchor="middle">${esc(t.back)}</text>`)
+    write(`social-studio/workflow.${lang}.svg`, svg({ id: 'fig-sst-flow', w: 840, h: 196, title: t.title, desc: t.desc, body: p.join('\n  ') }))
+  }
+}
+
+// ======================= social-studio/human-loop =======================
+{
+  const L = {
+    de: {
+      title: 'Aufteilung zwischen Mensch und Automatisierung',
+      desc: 'Zwei Reihen. Oben, hervorgehoben, unsere Arbeit: Formate und Bildsprache, Feedback am Beitrag, redaktionelle Entscheidung. Unten die automatisierten Schritte: Planung, Produktion, Veröffentlichung, Auswertung. Formate und Bildsprache gehen in die Planung ein, das Feedback geht in die Produktion und kommt von dort, die Auswertung führt zur redaktionellen Entscheidung.',
+      rows: ['Wir', 'Automatisiert'],
+      us: [['Formate und', 'Bildsprache'], ['Feedback', 'am Beitrag'], ['Redaktionelle', 'Entscheidung']],
+      auto: ['Planung', 'Produktion', 'Veröffentlichung', 'Auswertung'],
+    },
+    en: {
+      title: 'Division of work between people and automation',
+      desc: 'Two rows. On top, highlighted, our work: formats and visual language, feedback on the post, editorial decision. Below, the automated steps: planning, production, publishing, analysis. Formats and visual language go into planning, feedback goes to production and back, the analysis leads to the editorial decision.',
+      rows: ['Us', 'Automated'],
+      us: [['Formats and', 'visual language'], ['Feedback', 'on the post'], ['Editorial', 'decision']],
+      auto: ['Planning', 'Production', 'Publishing', 'Analysis'],
+    },
+  }
+  for (const [lang, t] of Object.entries(L)) {
+    const p = [], w = 144, xs = [108, 304, 500, 696], top = 4, low = 124, h = 56
+    p.push(label(0, top + h / 2, [t.rows[0]], 'fig-t-b', 18, 'start'))
+    p.push(label(0, low + h / 2, [t.rows[1]], 'fig-t-b', 18, 'start'))
+    ;[0, 1, 3].forEach((col, i) => {
+      p.push(box(xs[col], top, w, h, 'fig-focus'))
+      p.push(label(xs[col] + w / 2, top + h / 2, t.us[i], 'fig-t-on'))
+    })
+    t.auto.forEach((name, i) => {
+      p.push(box(xs[i], low, w, h))
+      p.push(label(xs[i] + w / 2, low + h / 2, [name]))
+      if (i < 3) p.push(arrow(xs[i] + w, xs[i + 1], low + h / 2))
+    })
+    const down = (x) => `<path class="fig-ln" d="M${x} ${top + h + 3}V${low - 10}"/>\n  <path class="fig-head" d="M${x} ${low - 3}l-4.5 -7h9z"/>`
+    const up = (x) => `<path class="fig-ln" d="M${x} ${low - 3}V${top + h + 10}"/>\n  <path class="fig-head" d="M${x} ${top + h + 3}l-4.5 7h9z"/>`
+    p.push(down(180), up(362), down(390), up(768))
+    write(`social-studio/human-loop.${lang}.svg`, svg({ id: 'fig-sst-human', w: 840, h: 184, title: t.title, desc: t.desc, body: p.join('\n  ') }))
+  }
+}
+
 // ======================= covers (wordless) =======================
 const cover = (body) => `<svg class="figure-svg fig-cover" width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   ${body.trim()}
@@ -479,4 +550,18 @@ const cover = (body) => `<svg class="figure-svg fig-cover" width="1600" height="
   }
   p.push(`<path class="fig-cover-flow fig-draw" pathLength="1" d="M700 600C760 600 760 330 905 330"/>`)
   write('urban-tree-transfer/cover.svg', cover(p.join('\n  ')))
+}
+{ // social-studio: a week of portrait posts on the calendar grid, some still open, one playing
+  const p = ['<rect class="fig-cover-bg" width="1600" height="900"/>']
+  let grid = ''
+  for (let x = 100; x < 1600; x += 100) grid += `M${x} 0V900`
+  for (let y = 100; y < 900; y += 100) grid += `M0 ${y}H1600`
+  p.push(`<path class="fig-cover-hair-t" d="${grid}"/>`)
+  const rows = ['bdb.brb', 'dbAbrrr', 'bbdrbrr']
+  const tone = { b: 'fig-bar', d: 'fig-dot', A: 'fig-bar-acc', r: 'fig-cover-ring' }
+  rows.forEach((row, j) => [...row].forEach((k, i) => {
+    if (k !== '.') p.push(`<rect class="${tone[k]}" x="${140 + i * 200}" y="${80 + j * 260}" width="120" height="220" rx="14"/>`)
+  }))
+  p.push('<path class="fig-ink-fill" d="M582 420L632 450L582 480Z"/>')
+  write('social-studio/cover.svg', cover(p.join('\n  ')))
 }

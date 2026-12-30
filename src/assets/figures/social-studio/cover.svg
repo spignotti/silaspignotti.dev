@@ -1,0 +1,25 @@
+<svg class="figure-svg fig-cover" width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect class="fig-cover-bg" width="1600" height="900"/>
+  <path class="fig-cover-hair-t" d="M100 0V900M200 0V900M300 0V900M400 0V900M500 0V900M600 0V900M700 0V900M800 0V900M900 0V900M1000 0V900M1100 0V900M1200 0V900M1300 0V900M1400 0V900M1500 0V900M0 100H1600M0 200H1600M0 300H1600M0 400H1600M0 500H1600M0 600H1600M0 700H1600M0 800H1600"/>
+  <rect class="fig-bar" x="140" y="80" width="120" height="220" rx="14"/>
+  <rect class="fig-dot" x="340" y="80" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="540" y="80" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="940" y="80" width="120" height="220" rx="14"/>
+  <rect class="fig-cover-ring" x="1140" y="80" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="1340" y="80" width="120" height="220" rx="14"/>
+  <rect class="fig-dot" x="140" y="340" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="340" y="340" width="120" height="220" rx="14"/>
+  <rect class="fig-bar-acc" x="540" y="340" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="740" y="340" width="120" height="220" rx="14"/>
+  <rect class="fig-cover-ring" x="940" y="340" width="120" height="220" rx="14"/>
+  <rect class="fig-cover-ring" x="1140" y="340" width="120" height="220" rx="14"/>
+  <rect class="fig-cover-ring" x="1340" y="340" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="140" y="600" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="340" y="600" width="120" height="220" rx="14"/>
+  <rect class="fig-dot" x="540" y="600" width="120" height="220" rx="14"/>
+  <rect class="fig-cover-ring" x="740" y="600" width="120" height="220" rx="14"/>
+  <rect class="fig-bar" x="940" y="600" width="120" height="220" rx="14"/>
+  <rect class="fig-cover-ring" x="1140" y="600" width="120" height="220" rx="14"/>
+  <rect class="fig-cover-ring" x="1340" y="600" width="120" height="220" rx="14"/>
+  <path class="fig-ink-fill" d="M582 420L632 450L582 480Z"/>
+</svg>

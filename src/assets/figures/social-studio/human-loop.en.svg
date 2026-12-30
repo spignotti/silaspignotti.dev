@@ -1,0 +1,37 @@
+<svg class="figure-svg fig-wide" width="840" height="184" viewBox="0 0 840 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-sst-human-t fig-sst-human-d">
+  <title id="fig-sst-human-t">Division of work between people and automation</title>
+  <desc id="fig-sst-human-d">Two rows. On top, highlighted, our work: formats and visual language, feedback on the post, editorial decision. Below, the automated steps: planning, production, publishing, analysis. Formats and visual language go into planning, feedback goes to production and back, the analysis leads to the editorial decision.</desc>
+  <text class="fig-t-b" x="0" y="37" text-anchor="start">Us</text>
+  <text class="fig-t-b" x="0" y="157" text-anchor="start">Automated</text>
+  <rect class="fig-focus" x="108.8" y="4.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t-on" x="180" y="28" text-anchor="middle">Formats and</text>
+  <text class="fig-t-on" x="180" y="46" text-anchor="middle">visual language</text>
+  <rect class="fig-focus" x="304.8" y="4.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t-on" x="376" y="28" text-anchor="middle">Feedback</text>
+  <text class="fig-t-on" x="376" y="46" text-anchor="middle">on the post</text>
+  <rect class="fig-focus" x="696.8" y="4.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t-on" x="768" y="28" text-anchor="middle">Editorial</text>
+  <text class="fig-t-on" x="768" y="46" text-anchor="middle">decision</text>
+  <rect class="fig-box" x="108.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="180" y="157" text-anchor="middle">Planning</text>
+  <path class="fig-ln" d="M255 152H297"/>
+  <path class="fig-head-muted" d="M302 152l-7 -4.5v9z"/>
+  <rect class="fig-box" x="304.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="376" y="157" text-anchor="middle">Production</text>
+  <path class="fig-ln" d="M451 152H493"/>
+  <path class="fig-head-muted" d="M498 152l-7 -4.5v9z"/>
+  <rect class="fig-box" x="500.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="572" y="157" text-anchor="middle">Publishing</text>
+  <path class="fig-ln" d="M647 152H689"/>
+  <path class="fig-head-muted" d="M694 152l-7 -4.5v9z"/>
+  <rect class="fig-box" x="696.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="768" y="157" text-anchor="middle">Analysis</text>
+  <path class="fig-ln" d="M180 63V114"/>
+  <path class="fig-head" d="M180 121l-4.5 -7h9z"/>
+  <path class="fig-ln" d="M362 121V70"/>
+  <path class="fig-head" d="M362 63l-4.5 7h9z"/>
+  <path class="fig-ln" d="M390 63V114"/>
+  <path class="fig-head" d="M390 121l-4.5 -7h9z"/>
+  <path class="fig-ln" d="M768 121V70"/>
+  <path class="fig-head" d="M768 63l-4.5 7h9z"/>
+</svg>

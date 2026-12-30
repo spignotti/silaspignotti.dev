@@ -1,0 +1,37 @@
+<svg class="figure-svg fig-wide" width="840" height="184" viewBox="0 0 840 184" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-sst-human-t fig-sst-human-d">
+  <title id="fig-sst-human-t">Aufteilung zwischen Mensch und Automatisierung</title>
+  <desc id="fig-sst-human-d">Zwei Reihen. Oben, hervorgehoben, unsere Arbeit: Formate und Bildsprache, Feedback am Beitrag, redaktionelle Entscheidung. Unten die automatisierten Schritte: Planung, Produktion, Veröffentlichung, Auswertung. Formate und Bildsprache gehen in die Planung ein, das Feedback geht in die Produktion und kommt von dort, die Auswertung führt zur redaktionellen Entscheidung.</desc>
+  <text class="fig-t-b" x="0" y="37" text-anchor="start">Wir</text>
+  <text class="fig-t-b" x="0" y="157" text-anchor="start">Automatisiert</text>
+  <rect class="fig-focus" x="108.8" y="4.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t-on" x="180" y="28" text-anchor="middle">Formate und</text>
+  <text class="fig-t-on" x="180" y="46" text-anchor="middle">Bildsprache</text>
+  <rect class="fig-focus" x="304.8" y="4.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t-on" x="376" y="28" text-anchor="middle">Feedback</text>
+  <text class="fig-t-on" x="376" y="46" text-anchor="middle">am Beitrag</text>
+  <rect class="fig-focus" x="696.8" y="4.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t-on" x="768" y="28" text-anchor="middle">Redaktionelle</text>
+  <text class="fig-t-on" x="768" y="46" text-anchor="middle">Entscheidung</text>
+  <rect class="fig-box" x="108.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="180" y="157" text-anchor="middle">Planung</text>
+  <path class="fig-ln" d="M255 152H297"/>
+  <path class="fig-head-muted" d="M302 152l-7 -4.5v9z"/>
+  <rect class="fig-box" x="304.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="376" y="157" text-anchor="middle">Produktion</text>
+  <path class="fig-ln" d="M451 152H493"/>
+  <path class="fig-head-muted" d="M498 152l-7 -4.5v9z"/>
+  <rect class="fig-box" x="500.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="572" y="157" text-anchor="middle">Veröffentlichung</text>
+  <path class="fig-ln" d="M647 152H689"/>
+  <path class="fig-head-muted" d="M694 152l-7 -4.5v9z"/>
+  <rect class="fig-box" x="696.8" y="124.8" width="142.5" height="54.5" rx="6"/>
+  <text class="fig-t" x="768" y="157" text-anchor="middle">Auswertung</text>
+  <path class="fig-ln" d="M180 63V114"/>
+  <path class="fig-head" d="M180 121l-4.5 -7h9z"/>
+  <path class="fig-ln" d="M362 121V70"/>
+  <path class="fig-head" d="M362 63l-4.5 7h9z"/>
+  <path class="fig-ln" d="M390 63V114"/>
+  <path class="fig-head" d="M390 121l-4.5 -7h9z"/>
+  <path class="fig-ln" d="M768 121V70"/>
+  <path class="fig-head" d="M768 63l-4.5 7h9z"/>
+</svg>

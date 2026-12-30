@@ -1,0 +1,26 @@
+<svg class="figure-svg fig-wide" width="840" height="196" viewBox="0 0 840 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-sst-flow-t fig-sst-flow-d">
+  <title id="fig-sst-flow-t">Der Ablauf in Social Studio</title>
+  <desc id="fig-sst-flow-d">Vier Kästen von links nach rechts: Redaktionsplan, Content-Pipeline, Multi-Channel-Publishing, Analytics. Unter dem Publishing stehen die Plattformen Instagram, Facebook, YouTube und TikTok. Ein Pfeil führt von Analytics unten zurück zum Redaktionsplan, beschriftet: Kennzahlen für die nächste Planung. Hervorgehoben ist die Content-Pipeline.</desc>
+  <rect class="fig-box" x="0.8" y="4.8" width="172.5" height="62.5" rx="6"/>
+  <text class="fig-t" x="87" y="41" text-anchor="middle">Redaktionsplan</text>
+  <path class="fig-ln" d="M177 36H215"/>
+  <path class="fig-head-muted" d="M220 36l-7 -4.5v9z"/>
+  <rect class="fig-focus" x="222.8" y="4.8" width="172.5" height="62.5" rx="6"/>
+  <text class="fig-t-on" x="309" y="41" text-anchor="middle">Content-Pipeline</text>
+  <path class="fig-ln" d="M399 36H437"/>
+  <path class="fig-head-muted" d="M442 36l-7 -4.5v9z"/>
+  <rect class="fig-box" x="444.8" y="4.8" width="172.5" height="62.5" rx="6"/>
+  <text class="fig-t" x="531" y="32" text-anchor="middle">Multi-Channel-</text>
+  <text class="fig-t" x="531" y="50" text-anchor="middle">Publishing</text>
+  <path class="fig-ln" d="M621 36H659"/>
+  <path class="fig-head-muted" d="M664 36l-7 -4.5v9z"/>
+  <rect class="fig-box" x="666.8" y="4.8" width="172.5" height="62.5" rx="6"/>
+  <text class="fig-t" x="753" y="41" text-anchor="middle">Analytics</text>
+  <path class="fig-ln" d="M531 71V93"/>
+  <rect class="fig-box-quiet" x="444.8" y="94.8" width="172.5" height="54.5" rx="6"/>
+  <text class="fig-t-sm" x="531" y="118" text-anchor="middle">Instagram · Facebook</text>
+  <text class="fig-t-sm" x="531" y="136" text-anchor="middle">YouTube · TikTok</text>
+  <path class="fig-ln" d="M753 71V188H87V79"/>
+  <path class="fig-head-muted" d="M87 72l-4.5 7h9z"/>
+  <text class="fig-t-s" x="265" y="180" text-anchor="middle">Kennzahlen für die nächste Planung</text>
+</svg>
