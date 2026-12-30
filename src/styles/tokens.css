@@ -43,7 +43,7 @@
 
   --container: 1200px;
   --text-column: 720px;
-  --section-gap: 64px;
+  --section-gap: 48px;
   --gutter: 16px;
 
   --text-display: 40px;
@@ -83,7 +83,7 @@
 
 @media (min-width: 768px) {
   :root {
-    --section-gap: 96px;
+    --section-gap: 64px;
     --gutter: 24px;
     --text-display: 64px;
     --text-h1: 44px;

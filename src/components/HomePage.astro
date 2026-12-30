@@ -70,7 +70,7 @@ const rest = cases.slice(1)
 
   <section class="anchor-host" id={ids.projects} aria-labelledby={`h-${ids.projects}`}>
     <div id={legacy.projects} class="alias-anchor"></div>
-    <div class="wrap section" style="padding-bottom:40px">
+    <div class="wrap section" style="padding-bottom:32px">
       <div class="section-head" style="margin-bottom:0">
         <h2 class="h2" id={`h-${ids.projects}`}>{headingNbsp(home.projectsTitle)}</h2>
         {home.projectsIntro && <p class="intro">{home.projectsIntro}</p>}
@@ -122,8 +122,9 @@ const rest = cases.slice(1)
     </div>
   </section>
 
-  <section class="wrap section" id={ids.contact} aria-labelledby={`h-${ids.contact}`}>
+  <section class="wrap section split" id={ids.contact} aria-labelledby={`h-${ids.contact}`}>
     <h2 class="h2" id={`h-${ids.contact}`}>{headingNbsp(home.contactTitle)}</h2>
+    <div class="split-body">
     <p class="intro contact-lead">{home.contactLead}</p>
     <div class="contact-links">
       {home.contactLinks.map((link) => {
@@ -151,6 +152,7 @@ const rest = cases.slice(1)
           </a>
         )
       })}
+    </div>
     </div>
   </section>
   <PersonSchema slot="jsonld" lang={lang} />

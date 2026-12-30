@@ -55,7 +55,7 @@ Brand tokens stay as they are in `src/styles/tokens.css`. Graphic tokens live in
 - Breakpoints: base (375), `≥640` nav goes single-row and fixed, `≥768` grids and pinned hero, `≥1024` body sections with a side heading, 5-up steps and timeline, `≥1280` max container.
 - `--page-pad`: 16 px (base), 24 px (≥768), 40 px (≥1280). Container `--container` 1200 px plus padding. No horizontal page scroll at any width.
 - Grid: 12 columns, gap 24 px (≥768). Base is one column.
-- Section rhythm: `--section-gap` (64 px, then 96 px at ≥768) top and bottom.
+- Section rhythm: `--section-gap` (48 px, then 64 px at ≥768) top and bottom.
 - Radii: controls 6 px, cards and figures 12 px, badges full. Hairlines 1 px `--color-border`. No shadows except the theme menu (`--shadow-overlay`).
 
 ## 4. Type
@@ -141,7 +141,7 @@ Structure: `section.hero[data-hero] > .hero-pin > canvas.hero-canvas + .hero-leg
 - Data: `heat-illustrative.json` + PNG (§9) and `berlin.json`. Sampling is nearest-cell from the data frame into the screen grid.
 
 ### 5.4 Case-study band (home, three large case studies)
-Element: `article.band`, full-bleed background. Inside it, `.wrap.band-grid` holds `.band-text` (columns 1–5) and `.band-fig` (columns 7–12). Padding 56 px (base) / 96 px (≥768).
+Element: `article.band`, full-bleed background. Inside it, `.wrap.band-grid` holds `.band-text` (columns 1–5) and `.band-fig` (columns 7–12). Padding 48 px (base) / 64 px (≥768).
 
 `.band-text`, in this order:
 1. The title as h3 with a link to the case.

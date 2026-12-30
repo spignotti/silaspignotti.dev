@@ -97,7 +97,7 @@ p { text-wrap: pretty; }
   .split-body { grid-column: 4 / span 7; }
 }
 
-.band { padding-block: 56px; }
+.band { padding-block: 48px; }
 .band-grid { display: grid; gap: 32px; align-items: center; }
 .band-title { font-size: clamp(28px, 3.4vw, 44px); line-height: 1.06; letter-spacing: -0.035em; margin-bottom: 16px; }
 .band-title a { text-decoration: none; }
@@ -117,7 +117,7 @@ p { text-wrap: pretty; }
 .band-fig { min-width: 0; }
 .band-fig .figure-svg { border-radius: var(--radius-card); }
 @media (min-width: 768px) {
-  .band { padding-block: 96px; }
+  .band { padding-block: 64px; }
   .band-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
   .band-text { grid-column: 1 / span 5; }
   .band-fig { grid-column: 7 / span 6; }
@@ -133,7 +133,7 @@ p { text-wrap: pretty; }
 .row-small:hover b, .row-small:focus-within b { transform: translateX(2px); }
 .row-small p { color: var(--color-muted); font-size: 15px; }
 @media (min-width: 768px) { .row-small { grid-template-columns: 220px 64px minmax(0, 1fr) auto; } }
-.all-link { padding-block: 24px 0; border-top: 1px solid var(--color-border); }
+.all-link { margin-top: 40px; padding-block: 24px 0; border-top: 1px solid var(--color-border); }
 
 .fields { display: grid; gap: 40px; }
 .field { border-top: 2px solid var(--color-text); padding-top: 20px; }
@@ -155,11 +155,11 @@ p { text-wrap: pretty; }
 
 .more-link { margin-top: 32px; }
 
-.contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 28px; }
+.contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
 .contact-links a { display: inline-flex; color: var(--color-text); text-decoration: none; transition: color var(--motion-base) var(--ease-standard); }
 .contact-links a:hover, .contact-links a:focus-visible { color: var(--color-accent); }
 .contact-links svg { width: 30px; height: 30px; display: block; }
-.contact-lead { margin-top: 12px; }
+.contact-lead { max-width: 34em; }
 
 .foot { border-top: 1px solid var(--color-border); padding-block: 32px 48px; font-size: 14px; color: var(--color-muted); }
 .foot a:hover, .foot a:focus-visible { color: var(--color-text); }
@@ -249,7 +249,8 @@ figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--c
 .card .st { font-size: 12px; color: var(--color-muted); }
 .card .st { font-family: var(--font-mono); font-weight: 500; }
 @media (min-width: 768px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } .card--lead { grid-column: 1 / -1; } }
-.cards--home { margin-top: 48px; }
+.cards--home { margin-top: 40px; }
+@media (min-width: 1024px) { .cards--home:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .rows--home { margin-top: 48px; }
 .further { margin-top: 64px; }
 .further h2 { font-size: var(--text-h3); line-height: var(--leading-h3); margin-bottom: 8px; }
