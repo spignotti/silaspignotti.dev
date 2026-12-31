@@ -9,7 +9,7 @@ This repository is the only source for all site copy: pages in `src/content/page
 - A project is published when its file exists in `src/content/projects/`. Projects that are not on the site have no file here.
 - Small repo, but `main` is live: a visible change is built on a side branch and goes live only after Silas has seen it (screenshots).
 - German at `/`, English at `/en/`. One file per language with the same slug.
-- Copy is written by skill `texte` with the voice file `~/work/bereiche/beruf-stimme.md`; the approved texts here set the sound.
+- Copy is written by skill `texte` with the voice file `~/work/.claude/skills/beruf/stimme.md`; the approved texts here set the sound.
 
 ## Stack
 
